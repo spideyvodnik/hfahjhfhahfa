@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "username": "Altair",
+      "password": "12345",
+      "name": "Альтаир",
+      "email": "altair@gmail.com"
+    }
+    {
+      "username": "Arystan",
+      "password": "qwerty",
+      "name": "Арыстан",
+      "email": "Arystan@example.com"
+    }
+  ]
+}

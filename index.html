@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный Кабинет | Авторизация</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="">
+</head>
+<body>
+
+    <div id="login-container" class="container active">
+        <div class="login-box">
+            <h1><i class="fas fa-lock"></i> Вход в Кабинет</h1>
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="username"><i class="fas fa-user"></i> Логин:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password"><i class="fas fa-key"></i> Пароль:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div id="error-message" class="error-message"></div>
+                <button type="submit" id="login-button">Войти</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="dashboard-container" class="container hidden">
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h2><i class="fas fa-graduation-cap"></i> Учебный Портал</h2>
+                <div class="user-info">
+                    <span id="welcome-message"></span>
+                    <button id="logout-button"><i class="fas fa-sign-out-alt"></i> Выйти</button>
+                </div>
+            </div>
+        </header>
+
+        <div class="dashboard-main">
+            <aside class="sidebar">
+                <h3><i class="fas fa-bars"></i> Меню</h3>
+                <ul>
+                    <li class="active-link"><i class="fas fa-home"></i> Главная</li>
+                    <li><i class="fas fa-book"></i> Мои Курсы</li>
+                    <li><i class="fas fa-calendar-alt"></i> Расписание</li>
+                    <li><i class="fas fa-cog"></i> Настройки</li>
+                </ul>
+            </aside>
+            
+            <main class="content">
+                <h1>Обзор Учебного Процесса</h1>
+                
+                <section class="stat-cards">
+                    <div class="card stat-card">
+                        <i class="fas fa-tasks icon-large blue-icon"></i>
+                        <p class="stat-value">4/6</p>
+                        <p class="stat-label">Активных курсов</p>
+                    </div>
+                    <div class="card stat-card">
+                        <i class="fas fa-star icon-large green-icon"></i>
+                        <p class="stat-value">92%</p>
+                        <p class="stat-label">Средний балл</p>
+                    </div>
+                    <div class="card stat-card">
+                        <i class="fas fa-clock icon-large orange-icon"></i>
+                        <p class="stat-value">14.00</p>
+                        <p class="stat-label">Ближайший урок</p>
+                    </div>
+                </section>
+                        </li>
+                    </ul>
+                </section>
+                
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
